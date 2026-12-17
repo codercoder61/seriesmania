@@ -61,7 +61,6 @@ function Watch() {
     
   return (
 
-
     <>
     <div id="info">
 {data !== null ? (
@@ -116,6 +115,7 @@ function Watch() {
   }
   referrerPolicy="origin"
   allowFullScreen
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
   height="550"
   scrolling="no"
   className="max-w-3xl mx-auto px-4 pt-10"
